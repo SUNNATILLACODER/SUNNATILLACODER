@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Cinematic Grand Waving Header Banner with Neon Emerald Subtitle -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080a0a,40:0d2538,80:0284c7,100:00f5a0&height=280&section=header&text=Sunnatilla%20Sharipov&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Fullstack%20%2F%20Frontend%20Software%20Engineer&descAlignY=62&descAlign=50&descColor=00f5a0" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080a0a,40:0d2538,80:0284c7,100:00f5a0&height=280&section=header&text=Sunnatilla%20Sharipov&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Software%20Engineer&descAlignY=62&descAlign=50&descColor=00f5a0" width="100%"/>
 
   <!-- High-Impact Action Buttons (For-The-Badge Style) -->
   <p align="center">
@@ -18,12 +18,12 @@
 
   <!-- Animated Neon Typing SVG with Bullet Separators -->
   <a href="https://sunnatillasharipov.uz" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F5A0&center=true&vCenter=true&width=750&lines=Fullstack+%2F+Frontend+Software+Engineer;React+19+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Tailwind;Python+%E2%80%A2+FastAPI+%E2%80%A2+Django+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker;Crafting+High-Performance+Web+%26+3D+Experiences;Open+to+Engineering+Opportunities!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F5A0&center=true&vCenter=true&width=750&lines=Frontend+Software+Engineer;React+19+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Tailwind;Python+%E2%80%A2+FastAPI+%E2%80%A2+Django+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker;Crafting+High-Performance+Web+%26+3D+Experiences;Open+to+Engineering+Opportunities!" alt="Typing SVG" />
   </a>
 
   <!-- Executive Cyber Status HUD Badges -->
   <p align="center">
-    <img src="https://img.shields.io/badge/FOCUS-FULLSTACK%20%2F%20FRONTEND-00F5A0?style=for-the-badge&logo=target&logoColor=black" alt="Focus"/>
+    <img src="https://img.shields.io/badge/FOCUS-FRONTEND-00F5A0?style=for-the-badge&logo=target&logoColor=black" alt="Focus"/>
     &nbsp;
     <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00F5A0?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status"/>
     &nbsp;
@@ -38,7 +38,7 @@
 
 ```bash
 sunnatilla@cyber-node:~$ whoami
-> Sunnatilla Sharipov — Fullstack & Frontend Software Engineer
+> Sunnatilla Sharipov — Frontend Software Engineer
 
 sunnatilla@cyber-node:~$ cat /etc/system_profile.json
 {
@@ -46,7 +46,7 @@ sunnatilla@cyber-node:~$ cat /etc/system_profile.json
   "education": "PDP University (Software Engineering)",
   "frontend_core": ["React 19", "Next.js", "TypeScript", "Tailwind CSS", "Three.js (3D WebGL)"],
   "backend_engine": ["Python 3.11+", "FastAPI", "Django 5", "PostgreSQL", "Docker Compose"],
-  "status": "Actively seeking Fullstack & Frontend Engineering roles 🚀"
+  "status": "Actively seeking Frontend Engineering roles 🚀"
 }
 ```
 

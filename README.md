@@ -7,7 +7,7 @@
   <p align="center">
     <img src="https://komarev.com/ghpvc/?username=SUNNATILLACODER&label=Profile%20Views&color=00f5a0&style=for-the-badge" alt="Profile Views"/>
     &nbsp;
-    <a href="https://portfolio-job-flax.vercel.app" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-00F5A0?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
+    <a href="https://sunnatillasharipov.uz" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-00F5A0?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
     &nbsp;
     <a href="https://t.me/war1pov_developer" target="_blank"><img src="https://img.shields.io/badge/TELEGRAM-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
     &nbsp;
@@ -17,7 +17,7 @@
   </p>
 
   <!-- Animated Neon Typing SVG with Bullet Separators -->
-  <a href="https://portfolio-job-flax.vercel.app" target="_blank">
+  <a href="https://sunnatillasharipov.uz" target="_blank">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F5A0&center=true&vCenter=true&width=750&lines=Fullstack+%2F+Frontend+Software+Engineer;React+19+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Tailwind;Python+%E2%80%A2+FastAPI+%E2%80%A2+Django+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker;Crafting+High-Performance+Web+%26+3D+Experiences;Open+to+Engineering+Opportunities!" alt="Typing SVG" />
   </a>
 
@@ -74,7 +74,9 @@ sunnatilla@cyber-node:~$ cat /etc/system_profile.json
 <h2 align="center">🚀 Flagship Engineering Projects</h2>
 
 ### 🌐 [3D Interactive Portfolio & Cyber Node](https://github.com/SUNNATILLACODER/Portfolio-job)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00F5A0?style=for-the-badge&logo=vercel&logoColor=black)](https://portfolio-job-flax.vercel.app)
+Trilingual (UZ/EN/RU) portfolio with an interactive Three.js 3D city, Framer Motion animations and SEO-optimized Vite build.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00F5A0?style=for-the-badge&logo=vercel&logoColor=black)](https://sunnatillasharipov.uz)
 [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUNNATILLACODER/Portfolio-job)
 [![React 19](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/SUNNATILLACODER/Portfolio-job)
 [![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://github.com/SUNNATILLACODER/Portfolio-job)
@@ -83,14 +85,19 @@ sunnatilla@cyber-node:~$ cat /etc/system_profile.json
 <br/>
 
 ### 🏨 [HotelOS — Enterprise Hospitality Platform](https://github.com/SUNNATILLACODER/Hotel)
+Hotel management system: 6 FastAPI microservices over RabbitMQ, real-time WebSocket dashboard, in-room guest tablet app, Prometheus + Grafana monitoring.
+
 [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUNNATILLACODER/Hotel)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/SUNNATILLACODER/Hotel)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://github.com/SUNNATILLACODER/Hotel)
+[![React](https://img.shields.io/badge/React_+_TS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/SUNNATILLACODER/Hotel)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/SUNNATILLACODER/Hotel)
+[![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)](https://github.com/SUNNATILLACODER/Hotel)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/SUNNATILLACODER/Hotel)
 
 <br/>
 
 ### ⚡ [NextGen CRM Engine](https://github.com/SUNNATILLACODER/CRM)
+Asynchronous CRM with lead scraping (Playwright), JWT + RBAC auth, SQLAdmin dashboard and Alembic migrations.
+
 [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUNNATILLACODER/CRM)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/SUNNATILLACODER/CRM)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/SUNNATILLACODER/CRM)
@@ -99,10 +106,12 @@ sunnatilla@cyber-node:~$ cat /etc/system_profile.json
 <br/>
 
 ### ⛩️ [Japan Web Platform API](https://github.com/SUNNATILLACODER/Japan-Site-Backend)
+Multilingual Django REST API with Swagger docs, Jazzmin admin and an Aiogram 3 Telegram notification bot.
+
 [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUNNATILLACODER/Japan-Site-Backend)
 [![Django 5](https://img.shields.io/badge/Django_5-092E20?style=for-the-badge&logo=django&logoColor=white)](https://github.com/SUNNATILLACODER/Japan-Site-Backend)
 [![Aiogram 3](https://img.shields.io/badge/Aiogram_3-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/SUNNATILLACODER/Japan-Site-Backend)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/SUNNATILLACODER/Japan-Site-Backend)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://github.com/SUNNATILLACODER/Japan-Site-Backend)
 
 <br/>
 
@@ -119,8 +128,15 @@ sunnatilla@cyber-node:~$ cat /etc/system_profile.json
 <br/>
 
 <div align="center">
-  <!-- Dynamic Contribution Waveform Graph with Matching Neon Emerald Accent -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SUNNATILLACODER&theme=tokyo-night&hide_border=false&border=00f5a0&area=true&bg_color=080a0a&color=00f5a0&line=00f5a0&point=61dafb" width="100%" alt="Contribution Dynamics" />
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=SUNNATILLACODER&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=false&border_color=00f5a0&bg_color=080a0a&title_color=00f5a0&icon_color=00f5a0&text_color=e0e0e0" height="180" alt="GitHub Stats" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Contribution Calendar -->
+  <img src="https://ghchart.rshah.org/00f5a0/SUNNATILLACODER" width="100%" alt="Contribution Calendar" />
 </div>
 
 <br/>
